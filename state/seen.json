@@ -104,6 +104,14 @@
       "track": "qa",
       "url": "https://www.learn4good.com/jobs/online_remote/software_development/5507656704/e/"
     },
+    "181abb08dfc45384": {
+      "company": "TechTriad",
+      "first_seen": "2026-11-29",
+      "score": 62.8,
+      "title": "SDET/UAT Testing - Hybrid",
+      "track": "qa",
+      "url": "https://www.ziprecruiter.com/c/techtriad/Job/SDET-UAT-Testing-Hybrid/-in-Charlotte,NC?jid=d3eeeed983cfbe4c"
+    },
     "1ac1948d48609c54": {
       "company": "OMNIREACH SOFTWARE PRIVATE LIMITED",
       "first_seen": "2026-11-26",
@@ -143,6 +151,14 @@
       "title": "Senior Backend Engineer, Real-Time AdTech & RTB",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/senior-backend-engineer-real-time-adtech-rtb--united-states--e71802909b81a20b2ecdd5381faa30224"
+    },
+    "28292104bf3fd858": {
+      "company": "BairesDev",
+      "first_seen": "2026-11-29",
+      "score": 37.8,
+      "title": "Remote SDET Lead: Automation Architect & Mentorship",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/remote-sdet-lead-automation-architect-mentorship--united-states--e952c17bdd3c5278b028245441141f611"
     },
     "2e8c9cbcc93457a0": {
       "company": "Navtech, Inc.",
@@ -184,6 +200,22 @@
       "track": "qa",
       "url": "https://hiregrid.4w.10001mb.com/job/remote-sdet-qa-engineer-automation-testing-183044729"
     },
+    "39804cb205b1718c": {
+      "company": "MasterBorn Software",
+      "first_seen": "2026-11-29",
+      "score": 53.9,
+      "title": "Middle Backend Developer",
+      "track": "sde",
+      "url": "https://us.trabajo.org/job-5003-50291aef87c615cefa0536914fb7f0c7"
+    },
+    "39c9416a2921e41c": {
+      "company": "DataAnnotation",
+      "first_seen": "2026-11-29",
+      "score": 37.9,
+      "title": "Java Developer - AI Trainer",
+      "track": "sde",
+      "url": "https://www.linkedin.com/jobs/view/java-developer-ai-trainer-at-dataannotation-4495208289"
+    },
     "3f46aa30fe9918fe": {
       "company": "Avum Inc.",
       "first_seen": "2026-09-30",
@@ -199,6 +231,14 @@
       "title": "SDET (Software Development Engineer in Test) - JS/TypeScript/Playwright",
       "track": "qa",
       "url": "https://jobgether.com/offer/6adfb8da22c2644c03f5c7ca-sdet-software-development-engineer-in-test---js-typescript-playwright"
+    },
+    "41b53cc3266616e9": {
+      "company": "SCRYPT",
+      "first_seen": "2026-11-29",
+      "score": 27.7,
+      "title": "Backend & Distributed Systems Engineer",
+      "track": "sde",
+      "url": "https://www.jobleads.com/us/job/backend-distributed-systems-engineer--united-states--e05f9037a2acd3b756ad09a546ed16342"
     },
     "41d8a84ef4f41ed7": {
       "company": "JamLoop",
@@ -271,14 +311,6 @@
       "title": "Remote SDET Engineer: CI/CD, API & Automation Expert",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-sdet-engineer-ci-cd-api-automation-expert--new-orleans--e3761f068fe6fd0d59d70c7d736cc3797"
-    },
-    "4caea36e5f05c625": {
-      "company": "Anuj Gope",
-      "first_seen": "2026-09-29",
-      "score": 27.0,
-      "title": "Associate Software Developer (Freshers / Entry Level)",
-      "track": "sde",
-      "url": "https://www.freshersbridge.in/jobs/associate-software-developer-anuj-gope"
     },
     "4f230e31f3adbd94": {
       "company": "uNaice GmbH",
@@ -423,6 +455,14 @@
       "title": "Remote SDET: AI-Driven Automation Engineer",
       "track": "qa",
       "url": "https://jobmesh.io/job/4481a73b-dd45-4578-891c-8db742b7a94b"
+    },
+    "6da0579340f79a00": {
+      "company": "Cotiviti",
+      "first_seen": "2026-11-29",
+      "score": 48.9,
+      "title": "SDET",
+      "track": "qa",
+      "url": "https://jobgether.com/offer/6b09da8c1870ab7f4cd34f55-sdet"
     },
     "6df2c4590d402812": {
       "company": "Giro.Tech",
@@ -583,14 +623,6 @@
       "title": "Backend Engineer, AI Coding Task Design OpenTrain AI connects experienced professionals with paid, p",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/backend-engineer-ai-coding-task-design-opentrain-ai-connects-experienced-professionals-with-paid-p--united-states--e9b8b1eaf023a74f82feb7929d6bf5989"
-    },
-    "84f6a54f9c2969d0": {
-      "company": "Freshers Dunia",
-      "first_seen": "2026-09-29",
-      "score": 29.0,
-      "title": "Stripe Internship 2026 Hiring Software Engineer Intern | Paid Internship",
-      "track": "sde",
-      "url": "https://www.shine.com/jobs/stripe-internship-hiring-software-engineer-intern-paid-internship/freshers-dunia/19595262"
     },
     "8708d2eaa28a8162": {
       "company": "The Home Depot",
@@ -984,6 +1016,14 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/backend-engineer-scalable-apis-for-productivity-remote--united-states--e1e1fd5926f32937ca24cbcff6dafea2e"
     },
+    "ddb10d871eac1dd7": {
+      "company": "Apptad",
+      "first_seen": "2026-11-29",
+      "score": 66.2,
+      "title": "SDET AI Lead/Senior/Junior",
+      "track": "qa",
+      "url": "https://us.trabajo.org/job-28646-b048c3f67cc2c74c323fb027274dfbfe"
+    },
     "df3b9fa2305bd741": {
       "company": "remote quest jobs",
       "first_seen": "2026-10-04",
@@ -1154,12 +1194,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 8,
-      "date": "2026-08-30",
-      "new": 1
-    },
     {
       "api_requests": 5,
       "candidates_after_dedup": 7,
@@ -1693,6 +1727,12 @@
       "candidates_after_dedup": 3,
       "date": "2026-11-28",
       "new": 2
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 21,
+      "date": "2026-11-29",
+      "new": 7
     }
   ]
 }
