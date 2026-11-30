@@ -1,13 +1,5 @@
 {
   "jobs": {
-    "010069cffc7263eb": {
-      "company": "remote quest jobs",
-      "first_seen": "2026-09-30",
-      "score": 58.1,
-      "title": "Associate SDET",
-      "track": "qa",
-      "url": "https://us.remotejobs.dedyn.io/job/1897146"
-    },
     "07104251cf18274c": {
       "company": "Cognizant Technology Solutions",
       "first_seen": "2026-11-21",
@@ -15,14 +7,6 @@
       "title": "Software Developer in Test (SDET) - Mobile, Web & API Automation-REMOTE",
       "track": "qa",
       "url": "https://www.ziprecruiter.com/c/Cognizant-Technology-Solutions/Job/Software-Developer-in-Test-(SDET)-Mobile,-Web-&-API-Automation-Remote/-in-Durham,NC?jid=c5ed356a797a4698"
-    },
-    "07538cb5c06055ac": {
-      "company": "Sur",
-      "first_seen": "2026-09-30",
-      "score": 29.6,
-      "title": "Senior SDET: Build High-Scale Testing Platforms",
-      "track": "qa",
-      "url": "https://www.jobleads.com/us/job/senior-sdet-build-high-scale-testing-platforms--united-states--ed58c9f072095b774cd07773254613b37"
     },
     "0ade7c8b71e02ee4": {
       "company": "SynergisticIT",
@@ -63,14 +47,6 @@
       "title": "Remote SDET: Automation\u2011Driven QA Engineer",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-sdet-automation-driven-qa-engineer--dallas--eff279ecdea966961c9264f9c5294b5a1"
-    },
-    "13adc0d3e9e15ee5": {
-      "company": "remote quest jobs",
-      "first_seen": "2026-09-30",
-      "score": 49.9,
-      "title": "URGENT NEED - \"SDET Engineer\" _ (100% REMOTE)\"",
-      "track": "qa",
-      "url": "https://us.remotejobs.dedyn.io/job/3724869"
     },
     "147924bce51e2b19": {
       "company": "Wiley Edge",
@@ -216,14 +192,6 @@
       "track": "sde",
       "url": "https://www.linkedin.com/jobs/view/java-developer-ai-trainer-at-dataannotation-4495208289"
     },
-    "3f46aa30fe9918fe": {
-      "company": "Avum Inc.",
-      "first_seen": "2026-09-30",
-      "score": 49.5,
-      "title": "Software Development Engineer in Test (SDET)",
-      "track": "qa",
-      "url": "https://jobgether.com/offer/6abb3f278a27695aea089475-software-development-engineer-in-test-sdet"
-    },
     "4063220721401744": {
       "company": "EPAM Systems",
       "first_seen": "2026-10-28",
@@ -367,14 +335,6 @@
       "title": "Senior Backend Engineer: Scalable APIs + Security Focus",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/senior-backend-engineer-scalable-apis-security-focus--united-states--e86a9a87be08c025341ec6490f7f84cf4"
-    },
-    "59105e48f114004d": {
-      "company": "Feedinkoo",
-      "first_seen": "2026-09-30",
-      "score": 36.4,
-      "title": "Remote Junior Web Developer - Full-Stack with React/Node",
-      "track": "sde",
-      "url": "https://jooble.org/jdp/-7450000610178787605"
     },
     "59779995562ae2b6": {
       "company": "remotepromsp",
@@ -832,22 +792,6 @@
       "track": "sde",
       "url": "https://remotedrift-production.up.railway.app/job/junior-data-scientist-ai-engineer-java-developer"
     },
-    "b84996016355f934": {
-      "company": "remote quest jobs",
-      "first_seen": "2026-09-30",
-      "score": 68.7,
-      "title": "Software Developer in Test (SDET) - II",
-      "track": "qa",
-      "url": "https://us.remotejobs.dedyn.io/job/software-developer-in-test-sdet-ii-129387009"
-    },
-    "b9551878be6e0eee": {
-      "company": "Staffing",
-      "first_seen": "2026-09-30",
-      "score": 67.5,
-      "title": "SDET- Owings Mills, MD",
-      "track": "qa",
-      "url": "https://jobmesh.io/job/c018e3a5-2f88-4b09-b255-6b6a728a06ac"
-    },
     "b9c7130472fe7e9b": {
       "company": "Trimble Inc.",
       "first_seen": "2026-10-28",
@@ -1152,14 +1096,6 @@
       "track": "sde",
       "url": "https://jobgether.com/offer/6b0610371870ab7f4cc2a377-full-stack-developer---java-spring-boot-angular"
     },
-    "facde986def876fe": {
-      "company": "FirstMessage",
-      "first_seen": "2026-09-30",
-      "score": 37.7,
-      "title": "Remote Backend Developer - Node.js | Games, MySQL/Redis",
-      "track": "sde",
-      "url": "https://www.jobleads.com/us/job/remote-backend-developer-node-js-games-mysql-redis--united-states--e3ae547ada83096cc362e7e2d5682c6ef"
-    },
     "fd22cc7606c46108": {
       "company": "Quo",
       "first_seen": "2026-11-21",
@@ -1194,12 +1130,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 5,
-      "candidates_after_dedup": 7,
-      "date": "2026-08-31",
-      "new": 2
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 7,
@@ -1733,6 +1663,12 @@
       "candidates_after_dedup": 21,
       "date": "2026-11-29",
       "new": 7
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 1,
+      "date": "2026-11-30",
+      "new": 0
     }
   ]
 }
