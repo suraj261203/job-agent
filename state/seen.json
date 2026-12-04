@@ -72,14 +72,6 @@
       "track": "sde",
       "url": "https://cloudsoftsol.com/jobs/ltimindtree-ai-software-engineer-fresher-hyderabad-2026/"
     },
-    "16b7f7c33610b4c5": {
-      "company": "Bright Vision Technologies",
-      "first_seen": "2026-10-04",
-      "score": 66.9,
-      "title": "Remote SDET Engineer: Build Robust Test Automation & Quality",
-      "track": "qa",
-      "url": "https://www.learn4good.com/jobs/online_remote/software_development/5507656704/e/"
-    },
     "181abb08dfc45384": {
       "company": "TechTriad",
       "first_seen": "2026-11-29",
@@ -103,14 +95,6 @@
       "title": "Software Development Engineer in Test",
       "track": "qa",
       "url": "https://www.linkedin.com/jobs/view/software-development-engineer-in-test-at-insperity-4457402277"
-    },
-    "1cef76c1169bdf00": {
-      "company": "SHR Consulting Group",
-      "first_seen": "2026-10-04",
-      "score": 36.7,
-      "title": "Senior Java Cloud Developer",
-      "track": "sde",
-      "url": "https://www.virtualvocations.com/job/senior-java-cloud-developer-3282321-i.html"
     },
     "24050fd1cb3e98c1": {
       "company": "ARM",
@@ -167,14 +151,6 @@
       "title": "Remote Backend Developer \u2013 Entry Level",
       "track": "sde",
       "url": "https://remoterush.mysmartpros.com/job/3488237"
-    },
-    "38b18dfa6a7bfaf5": {
-      "company": "HireGrid",
-      "first_seen": "2026-10-04",
-      "score": 34.7,
-      "title": "Remote SDET QA Engineer: Automation & Testing",
-      "track": "qa",
-      "url": "https://hiregrid.4w.10001mb.com/job/remote-sdet-qa-engineer-automation-testing-183044729"
     },
     "39804cb205b1718c": {
       "company": "MasterBorn Software",
@@ -304,14 +280,6 @@
       "track": "sde",
       "url": "https://www.monster.com/job-openings/junior-java-developer-junior-generative-ai-engineer-remote-san-jose-ca--442c08f1-c7cc-48ab-80eb-c2f12a40ed00"
     },
-    "520e4976fdd4ea2e": {
-      "company": "Hire With Jarvis - Lance Melendez",
-      "first_seen": "2026-10-04",
-      "score": 53.7,
-      "title": "Remote Junior SDET - API & Web Automation",
-      "track": "qa",
-      "url": "https://www.learn4good.com/jobs/online_remote/software_development/5498977913/e/"
-    },
     "545e6cbf9b323851": {
       "company": "Twilio Inc.",
       "first_seen": "2026-10-24",
@@ -359,14 +327,6 @@
       "title": "SDET Automation Tester - Beginner Level Work From Home",
       "track": "qa",
       "url": "https://writerjobusa.wpcomstaging.com/sdet-automation-tester-beginner-level-work-from-home/"
-    },
-    "5e87953fc45573f3": {
-      "company": "Kobie",
-      "first_seen": "2026-10-04",
-      "score": 67.7,
-      "title": "SDET",
-      "track": "qa",
-      "url": "https://www.linkedin.com/jobs/view/sdet-at-kobie-4471994684"
     },
     "610480fa57af3a84": {
       "company": "Remotical",
@@ -792,14 +752,6 @@
       "track": "qa",
       "url": "https://www.jobleads.com/in/job/embedded-test-engineer-entry-level--dadri--mayur-vihar--e44c2ddcfef222bd803c1543a3ea6bfd5"
     },
-    "b8379602907135ae": {
-      "company": "remote drift",
-      "first_seen": "2026-10-04",
-      "score": 56.1,
-      "title": "junior data scientist /AI engineer/Java Developer",
-      "track": "sde",
-      "url": "https://remotedrift-production.up.railway.app/job/junior-data-scientist-ai-engineer-java-developer"
-    },
     "b9c7130472fe7e9b": {
       "company": "Trimble Inc.",
       "first_seen": "2026-10-28",
@@ -904,14 +856,6 @@
       "track": "sde",
       "url": "https://remotable.y7c.nichesite.org/remote-jobs/entry-level-java-developer-specializing-in-nlp-and-deep-learning-remote-opportunity-at-bri-1"
     },
-    "cd71ec466aed6e88": {
-      "company": "Keeper Security",
-      "first_seen": "2026-10-04",
-      "score": 55.6,
-      "title": "Software Development Test Engineer (SDET), Android",
-      "track": "qa",
-      "url": "https://www.theladders.com/job/software-development-test-engineer-sdet-android-keepersecurity-virtual-travel_89141400"
-    },
     "d03beaad8c840be7": {
       "company": "Gruve",
       "first_seen": "2026-10-28",
@@ -975,14 +919,6 @@
       "title": "SDET AI Lead/Senior/Junior",
       "track": "qa",
       "url": "https://us.trabajo.org/job-28646-b048c3f67cc2c74c323fb027274dfbfe"
-    },
-    "df3b9fa2305bd741": {
-      "company": "remote quest jobs",
-      "first_seen": "2026-10-04",
-      "score": 35.3,
-      "title": "REMOTE SDET- Software Developer Engineer Test - Senior (6-10 Years)",
-      "track": "qa",
-      "url": "https://us.remotejobs.dedyn.io/job/4657580"
     },
     "df734011deb948c5": {
       "company": "Addepto",
@@ -1154,12 +1090,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 0,
-      "date": "2026-09-03",
-      "new": 0
-    },
     {
       "api_requests": 5,
       "candidates_after_dedup": 0,
@@ -1693,6 +1623,12 @@
       "candidates_after_dedup": 21,
       "date": "2026-12-03",
       "new": 4
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 4,
+      "date": "2026-12-04",
+      "new": 0
     }
   ]
 }
