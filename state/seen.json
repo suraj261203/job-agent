@@ -568,6 +568,14 @@
       "track": "sde",
       "url": "https://in.jooble.org/jdp/2446666463273655325"
     },
+    "8807019ee2eb16b2": {
+      "company": "ZENNER India",
+      "first_seen": "2026-12-06",
+      "score": 57.2,
+      "title": "Associate Software Engineer",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-zenner-india-4496281255"
+    },
     "8aa97cbd9d6973f3": {
       "company": "MSX.com",
       "first_seen": "2026-11-13",
@@ -736,6 +744,14 @@
       "track": "qa",
       "url": "https://us.remotejobs.dedyn.io/job/remote-quality-assurance-software-development-engineer-in-test-sdet-4cd9a0ac"
     },
+    "b3e4beb956cfe3ff": {
+      "company": "VisiLean Ltd",
+      "first_seen": "2026-12-06",
+      "score": 59.4,
+      "title": "Software Engineer in Test",
+      "track": "qa",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-in-test-at-visilean-ltd-4495167580"
+    },
     "b5bd22d866f94e02": {
       "company": "Charles Schwab",
       "first_seen": "2026-10-31",
@@ -863,6 +879,14 @@
       "title": "Junior Full Stack Developer",
       "track": "sde",
       "url": "https://jobgether.com/offer/6adc188222c2644c03e6fa93-junior-full-stack-developer"
+    },
+    "d1d62b97f3d76b45": {
+      "company": "Quest Global",
+      "first_seen": "2026-12-06",
+      "score": 25.8,
+      "title": "Software Engineer - C#",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-c%23-at-quest-global-4497143614"
     },
     "d24ad46ed0840584": {
       "company": "Automation Anywhere",
@@ -1032,6 +1056,14 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/backend-engineer-go-java-scalable-event-driven-systems--united-states--e0efd3277c94fae9e99f071bfbf04b6a8"
     },
+    "f2ad12cc0ad3df6e": {
+      "company": "Capgemini",
+      "first_seen": "2026-12-06",
+      "score": 26.0,
+      "title": "Associate Software Engineer",
+      "track": "sde",
+      "url": "https://www.capgemini.com/in-en/jobs/536338-en_GB+sap_btp"
+    },
     "f374aaa28003f562": {
       "company": "SAIC",
       "first_seen": "2026-12-03",
@@ -1090,12 +1122,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 0,
-      "date": "2026-09-05",
-      "new": 0
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 10,
@@ -1629,6 +1655,12 @@
       "candidates_after_dedup": 3,
       "date": "2026-12-05",
       "new": 0
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 14,
+      "date": "2026-12-06",
+      "new": 4
     }
   ]
 }
