@@ -64,14 +64,6 @@
       "track": "qa",
       "url": "https://jobmesh.io/job/e1b756e7-1bc3-4877-86a9-26fa18b0ee6a"
     },
-    "15d4d9215ad693c5": {
-      "company": "LTIMindtree",
-      "first_seen": "2026-10-07",
-      "score": 38.8,
-      "title": "AI Software Engineer \u2014 Fresher / Trainee (LTIMindtree, Hyderabad 2026)",
-      "track": "sde",
-      "url": "https://cloudsoftsol.com/jobs/ltimindtree-ai-software-engineer-fresher-hyderabad-2026/"
-    },
     "181abb08dfc45384": {
       "company": "TechTriad",
       "first_seen": "2026-11-29",
@@ -304,6 +296,14 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/senior-backend-engineer-scalable-apis-security-focus--united-states--e86a9a87be08c025341ec6490f7f84cf4"
     },
+    "58465406f95a4004": {
+      "company": "Pronexus",
+      "first_seen": "2026-12-07",
+      "score": 36.4,
+      "title": "Remote Java Backend Engineer \u2014 Spring Boot & Microservices",
+      "track": "sde",
+      "url": "https://www.recruit.net/job/java-backend-engineer-spring-boot-jobs/40925F1B421C3325"
+    },
     "59779995562ae2b6": {
       "company": "remotepromsp",
       "first_seen": "2026-10-12",
@@ -431,6 +431,14 @@
       "title": "Backend Go Developer - Flexible Hours & Growth",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/backend-go-developer-flexible-hours-growth--united-states--e5f91ace8e71439cc14941c8fa7ac3230"
+    },
+    "751542eb841fabd4": {
+      "company": "dotmatics",
+      "first_seen": "2026-12-07",
+      "score": 47.6,
+      "title": "SDET: Remote Cloud Science Platform Automation",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/sdet-remote-cloud-science-platform-automation--united-states--e949ee81ec444842f519b64f983352956"
     },
     "754aa57450759aeb": {
       "company": "Codingcircle",
@@ -600,6 +608,14 @@
       "track": "sde",
       "url": "https://jobgether.com/offer/6ad2b3cc49c73d7b998af6ad-senior-full-stack-developer-ai-native-engineering---java-spring-boot-angular"
     },
+    "91375e36c49e78d1": {
+      "company": "Syms Strategic Group, LLC (SSG)",
+      "first_seen": "2026-12-07",
+      "score": 61.1,
+      "title": "Software Developer in Test (SDET)",
+      "track": "qa",
+      "url": "https://www.monster.com/job-openings/software-developer-in-test-sdet-bethesda-md--26ac74d1-06fd-4e19-b90c-16d3cb9ab7f5"
+    },
     "9165d95ba4138941": {
       "company": "Apera",
       "first_seen": "2026-11-17",
@@ -656,13 +672,13 @@
       "track": "qa",
       "url": "https://www.jobleads.com/in/job/sdet-ai-tools--hyderabad--e27ef06802d6dbd9e46baa6cff22e0151"
     },
-    "a0e9a6656b6cc930": {
-      "company": "Nobl Q",
-      "first_seen": "2026-10-07",
-      "score": 46.4,
-      "title": "Fresher (Batch 2026) | Software Developer",
+    "9d760aa129af55e0": {
+      "company": "medialabaiinc",
+      "first_seen": "2026-12-07",
+      "score": 38.8,
+      "title": "Go Backend Engineer (Contractor) \u2014 Mexico/Argentina, Microservices",
       "track": "sde",
-      "url": "https://www.glassdoor.co.in/job-listing/fresher-batch-2026-software-developer-nobl-q-JV_IC2836047_KO0,37_KE38,44.htm?jl=1010022794255"
+      "url": "https://www.jobleads.com/us/job/go-backend-engineer-contractor-mexico-argentina-microservices--united-states--e147d60fae337003d51c5f2ce13dfc449"
     },
     "a1340aa897ae90ee": {
       "company": "LiveMindz Inc.",
@@ -816,14 +832,6 @@
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/software-engineer-in-test-sdet-fully-remote--united-states--e3dae30a0a7c1506b1dba773d3cf841c7"
     },
-    "c06ccf759380e25b": {
-      "company": "Freshers Dunia",
-      "first_seen": "2026-10-07",
-      "score": 26.0,
-      "title": "L&T Technology Services Recruitment 2026 Hiring Software Engineer \u2013 Freshers & 0\u20132 Years | 2023\u20132026 Batch",
-      "track": "sde",
-      "url": "https://freshersdunia.in/lt-technology-services-recruitment-2026-hiring/"
-    },
     "c06f536bfda9f060": {
       "company": "Workiva, Inc.",
       "first_seen": "2026-10-08",
@@ -855,14 +863,6 @@
       "title": "Junior SDET",
       "track": "qa",
       "url": "https://us.remotejobs.dedyn.io/job/2901541"
-    },
-    "c8fc65701934252e": {
-      "company": "Cloud Soft Solutions",
-      "first_seen": "2026-10-07",
-      "score": 30.4,
-      "title": "Google Software Engineering Intern \u2014 Summer 2026",
-      "track": "sde",
-      "url": "https://www.jobleads.com/in/job/google-software-engineering-intern-summer-2026--bengaluru--ea171cfb49d67afaf5577aed5040f5f09"
     },
     "ca4cb80e3d0f8b4f": {
       "company": "Remotable",
@@ -1122,12 +1122,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 10,
-      "date": "2026-09-06",
-      "new": 0
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 10,
@@ -1660,6 +1654,12 @@
       "api_requests": 6,
       "candidates_after_dedup": 14,
       "date": "2026-12-06",
+      "new": 4
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 23,
+      "date": "2026-12-07",
       "new": 4
     }
   ]
