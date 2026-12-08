@@ -80,14 +80,6 @@
       "track": "qa",
       "url": "https://bebee.com/in/jobs/junior-qa-engineer-omnireach-software-private-limited-hyderabad--techmap_in_omnireach_2540"
     },
-    "1b1714bae2932f12": {
-      "company": "Insperity",
-      "first_seen": "2026-10-08",
-      "score": 56.9,
-      "title": "Software Development Engineer in Test",
-      "track": "qa",
-      "url": "https://www.linkedin.com/jobs/view/software-development-engineer-in-test-at-insperity-4457402277"
-    },
     "24050fd1cb3e98c1": {
       "company": "ARM",
       "first_seen": "2026-11-08",
@@ -336,14 +328,6 @@
       "track": "qa",
       "url": "https://remotical.0u.66ghz.com/job/junior-sdet-e4264ec9"
     },
-    "62fe19282a99c3a6": {
-      "company": "remote quest jobs",
-      "first_seen": "2026-10-08",
-      "score": 60.1,
-      "title": "Junior data scientist /Java Spring boot developer",
-      "track": "sde",
-      "url": "https://us.remotejobs.dedyn.io/job/junior-data-scientist-java-spring-boot-developer"
-    },
     "637dd784bca2b946": {
       "company": "HRM",
       "first_seen": "2026-10-16",
@@ -480,14 +464,6 @@
       "track": "qa",
       "url": "https://in.jooble.org/jdp/4777221375998004512"
     },
-    "7b1bfc597c93dc40": {
-      "company": "Rippling, Inc.",
-      "first_seen": "2026-10-08",
-      "score": 28.9,
-      "title": "Remote Senior SDET: Playwright & CI/CD Automation Leader",
-      "track": "qa",
-      "url": "https://www.jobleads.com/us/job/remote-senior-sdet-playwright-ci-cd-automation-leader--austin--e17819a48fd2bb73b22d507d6646d5b8d"
-    },
     "7c221ad341487e48": {
       "company": "remote quest jobs",
       "first_seen": "2026-11-21",
@@ -591,14 +567,6 @@
       "title": "Java Developer (Spot Trading/Derivatives/Trading Link)",
       "track": "sde",
       "url": "https://tt3labs.com/en/job/java-developer-spot-tradingderivativestr-mwadock8"
-    },
-    "8d7428a53570c71f": {
-      "company": "HelloKindred",
-      "first_seen": "2026-10-08",
-      "score": 35.1,
-      "title": "Kotlin (or Java) Developer",
-      "track": "sde",
-      "url": "https://lensa.com/job-v1/hellokindred/remote/java-developer/31759578709ccf2be929797d4071736e"
     },
     "8f5fd2b19f0cf137": {
       "company": "The Whiteam",
@@ -832,14 +800,6 @@
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/software-engineer-in-test-sdet-fully-remote--united-states--e3dae30a0a7c1506b1dba773d3cf841c7"
     },
-    "c06f536bfda9f060": {
-      "company": "Workiva, Inc.",
-      "first_seen": "2026-10-08",
-      "score": 51.1,
-      "title": "Senior Software Engineer - Remote, AI-Driven Platform",
-      "track": "sde",
-      "url": "https://www.jobleads.com/us/job/senior-software-engineer-remote-ai-driven-platform--ames--e6a9f0b74a354bd6818c06c0a5da6d137"
-    },
     "c1f081a855670c0b": {
       "company": "IRIS Software Group",
       "first_seen": "2026-11-05",
@@ -855,14 +815,6 @@
       "title": "Remote SDET Lead - Build Reliable Healthcare Automation",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-sdet-lead-build-reliable-healthcare-automation--united-states--e582e422c00b1d71361b9e3044123092e"
-    },
-    "c4a28893dfe8c95f": {
-      "company": "remote quest jobs",
-      "first_seen": "2026-10-08",
-      "score": 72.8,
-      "title": "Junior SDET",
-      "track": "qa",
-      "url": "https://us.remotejobs.dedyn.io/job/2901541"
     },
     "ca4cb80e3d0f8b4f": {
       "company": "Remotable",
@@ -943,14 +895,6 @@
       "title": "SDET AI Lead/Senior/Junior",
       "track": "qa",
       "url": "https://us.trabajo.org/job-28646-b048c3f67cc2c74c323fb027274dfbfe"
-    },
-    "df734011deb948c5": {
-      "company": "Addepto",
-      "first_seen": "2026-10-08",
-      "score": 39.9,
-      "title": "Senior Java Developer (Platform Modernization)",
-      "track": "sde",
-      "url": "https://jobgether.com/offer/6ac585038a27695aea345363-senior-java-developer-platform-modernization"
     },
     "e124fe08879eadda": {
       "company": "Aviatrix",
@@ -1072,14 +1016,6 @@
       "track": "qa",
       "url": "https://www.remoterocketship.com/us/company/saic-2/jobs/qa-automation-engineer-selenium-playwright-united-states-remote/"
     },
-    "f4274b043a14dc68": {
-      "company": "Keeper Security",
-      "first_seen": "2026-10-08",
-      "score": 49.1,
-      "title": "Remote Android SDET: Automation & CI/CD",
-      "track": "qa",
-      "url": "https://www.jobleads.com/us/job/remote-android-sdet-automation-ci-cd--united-states--e3d6acf3f88d3234584aad717d48a8ddb"
-    },
     "f4e037a80cc937b9": {
       "company": "vmysmartpros",
       "first_seen": "2026-10-12",
@@ -1122,12 +1058,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 10,
-      "date": "2026-09-07",
-      "new": 2
-    },
     {
       "api_requests": 5,
       "candidates_after_dedup": 10,
@@ -1661,6 +1591,12 @@
       "candidates_after_dedup": 23,
       "date": "2026-12-07",
       "new": 4
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 5,
+      "date": "2026-12-08",
+      "new": 0
     }
   ]
 }
