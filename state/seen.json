@@ -296,6 +296,14 @@
       "track": "sde",
       "url": "https://www.recruit.net/job/java-backend-engineer-spring-boot-jobs/40925F1B421C3325"
     },
+    "58db9a774f5803f5": {
+      "company": "Apple",
+      "first_seen": "2026-12-09",
+      "score": 89.1,
+      "title": "Early Career SDET (Web + Server), Find My",
+      "track": "qa",
+      "url": "https://hiredoor.in/jobs/early-career-sdet-web-server-find-my-9822ad"
+    },
     "59779995562ae2b6": {
       "company": "remotepromsp",
       "first_seen": "2026-10-12",
@@ -543,14 +551,6 @@
       "title": "SDET: End-to-End Automation for Identity & APIs",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/sdet-end-to-end-automation-for-identity-apis--united-states--e427e58451b42db1f3c169eb279aad94a"
-    },
-    "8803edd34476d730": {
-      "company": "confidential",
-      "first_seen": "2026-10-09",
-      "score": 47.1,
-      "title": "Looking for Java Developer",
-      "track": "sde",
-      "url": "https://in.jooble.org/jdp/2446666463273655325"
     },
     "8807019ee2eb16b2": {
       "company": "ZENNER India",
@@ -904,14 +904,6 @@
       "track": "qa",
       "url": "https://www.linkedin.com/jobs/view/senior-mts-sdet-test-infrastructure-at-aviatrix-4478854064"
     },
-    "e18638a2e9f292ce": {
-      "company": "NexisGrow Jobs & Internships",
-      "first_seen": "2026-10-09",
-      "score": 36.7,
-      "title": "SDET II at Concentrix",
-      "track": "qa",
-      "url": "https://in.linkedin.com/jobs/view/sdet-ii-at-concentrix-at-nexisgrow-jobs-internships-4477623206"
-    },
     "e3e997b41701e3bb": {
       "company": "monzoreferrals",
       "first_seen": "2026-12-03",
@@ -1032,6 +1024,14 @@
       "track": "sde",
       "url": "https://jobgether.com/offer/6b0610371870ab7f4cc2a377-full-stack-developer---java-spring-boot-angular"
     },
+    "fb0dcf1e19d27125": {
+      "company": "Talentjoin Crafters Hr Private Limited",
+      "first_seen": "2026-12-09",
+      "score": 48.9,
+      "title": "QA Automatiuon Engineer-US Healthcare",
+      "track": "qa",
+      "url": "https://in.jooble.org/jdp/-2819138217986820896"
+    },
     "fd22cc7606c46108": {
       "company": "Quo",
       "first_seen": "2026-11-21",
@@ -1058,12 +1058,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 5,
-      "candidates_after_dedup": 10,
-      "date": "2026-09-08",
-      "new": 5
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 55,
@@ -1597,6 +1591,12 @@
       "candidates_after_dedup": 5,
       "date": "2026-12-08",
       "new": 0
+    },
+    {
+      "api_requests": 5,
+      "candidates_after_dedup": 6,
+      "date": "2026-12-09",
+      "new": 2
     }
   ]
 }
