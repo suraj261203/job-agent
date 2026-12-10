@@ -744,6 +744,14 @@
       "track": "sde",
       "url": "https://softojobs.com/job/charles-schwab-hiring-associate-java-developer-in-hyderabad-onsite"
     },
+    "b6f96d1546b0cde1": {
+      "company": "Acquarius Capstorm Limited",
+      "first_seen": "2026-12-10",
+      "score": 36.4,
+      "title": "Software Engineer \u2013 .NET & Cloud (Full Stack) @Kochi",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-net-cloud-full-stack-%40kochi-at-acquarius-capstorm-limited-4499336347"
+    },
     "b79b41062228714c": {
       "company": "Soul Ai",
       "first_seen": "2026-11-08",
@@ -767,6 +775,14 @@
       "title": "2026 India Software Engineering Internship",
       "track": "sde",
       "url": "https://in.jooble.org/jdp/820675034050193254"
+    },
+    "bb9abb6c12e2f4d0": {
+      "company": "Siemens",
+      "first_seen": "2026-12-10",
+      "score": 30.7,
+      "title": "Software Test Engineer",
+      "track": "qa",
+      "url": "https://in.linkedin.com/jobs/view/software-test-engineer-at-siemens-4497945592"
     },
     "bbc9de7aaae052df": {
       "company": "Coy",
@@ -815,6 +831,14 @@
       "title": "Remote SDET Lead - Build Reliable Healthcare Automation",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-sdet-lead-build-reliable-healthcare-automation--united-states--e582e422c00b1d71361b9e3044123092e"
+    },
+    "c573ac0feda640d1": {
+      "company": "Blue Yonder",
+      "first_seen": "2026-12-10",
+      "score": 73.9,
+      "title": "Software Engineer- ReactJS, Redux & Flux",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-reactjs-redux-flux-at-blue-yonder-4499390291"
     },
     "ca4cb80e3d0f8b4f": {
       "company": "Remotable",
@@ -944,6 +968,14 @@
       "track": "sde",
       "url": "https://jobsnet.in/flex-hiring-freshers-as-associate-software-engineer-in-chennai/"
     },
+    "ecd3879f596b2b57": {
+      "company": "Tyler Technologies",
+      "first_seen": "2026-12-10",
+      "score": 52.1,
+      "title": "Associate Software Engineering (Pune)",
+      "track": "sde",
+      "url": "https://www.shine.com/jobs/associate-software-engineering-pune/tyler-technologies/20193910"
+    },
     "ed312a598326b88a": {
       "company": "Binance",
       "first_seen": "2026-12-03",
@@ -1058,12 +1090,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 55,
-      "date": "2026-09-09",
-      "new": 21
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 47,
@@ -1597,6 +1623,12 @@
       "candidates_after_dedup": 6,
       "date": "2026-12-09",
       "new": 2
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 13,
+      "date": "2026-12-10",
+      "new": 4
     }
   ]
 }
