@@ -16,14 +16,6 @@
       "track": "sde",
       "url": "https://www.monster.com/job-openings/junior-spring-boot-backend-developer-junior-ai-engineer-remote-chicago-il--04b02dd2-3810-4726-b929-f3d15e145a0b"
     },
-    "0db6a04e860e3b28": {
-      "company": "Accenture India",
-      "first_seen": "2026-10-11",
-      "score": 26.0,
-      "title": "Accenture India Recruitment 2026 \u2013 Associate Software Engineer (ASE) \u2013 25 \u2013 25,000 Vacancies",
-      "track": "sde",
-      "url": "https://freshervacancy.in/jobs/accenture-india-recruitment-2026-campus-drive-associate-software-engineer-ase-25-000-vacancies"
-    },
     "0ed55a64206ef359": {
       "company": "Crossing Hurdles",
       "first_seen": "2026-11-09",
@@ -112,6 +104,14 @@
       "track": "qa",
       "url": "https://www.ziprecruiter.com/c/Navtech/Job/URGENT-NEED--SDET-Engineer-_-(100-REMOTE)-/-in-Remote,US?jid=a72e9b57a62df972"
     },
+    "3257c4193226890e": {
+      "company": "loanDepot",
+      "first_seen": "2026-12-11",
+      "score": 55.0,
+      "title": "Sr. SDET (Selenium/Automation) 2 Locations",
+      "track": "qa",
+      "url": "https://www.remotefront.com/remote-jobs/loandepot-sr-sdet-selenium-automation-2-locations-dk1am"
+    },
     "33108456d7ab7a0e": {
       "company": "Perfict Global, Inc.",
       "first_seen": "2026-11-10",
@@ -159,6 +159,14 @@
       "title": "SDET (Software Development Engineer in Test) - JS/TypeScript/Playwright",
       "track": "qa",
       "url": "https://jobgether.com/offer/6adfb8da22c2644c03f5c7ca-sdet-software-development-engineer-in-test---js-typescript-playwright"
+    },
+    "40afa8942b5cecb2": {
+      "company": "BairesDev",
+      "first_seen": "2026-12-11",
+      "score": 46.8,
+      "title": "Semi Senior SDET - Remote Work | REF#303136",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/semi-senior-sdet-remote-work-ref-303136--united-states--ea8bbd4629c178c795ebc57d8b14acf6b"
     },
     "41b53cc3266616e9": {
       "company": "SCRYPT",
@@ -872,6 +880,14 @@
       "track": "qa",
       "url": "https://jobgether.com/offer/6ad92ef7a8fae18ba2dbaf7b-sdet"
     },
+    "d36884eea5515389": {
+      "company": "Leonardo DRS, Inc.",
+      "first_seen": "2026-12-11",
+      "score": 44.9,
+      "title": "Senior Software Engineer - UI-Focused Full-Stack - Full-time",
+      "track": "sde",
+      "url": "https://www.snagajob.com/jobs/1305286827"
+    },
     "d519b56b4d8b49ef": {
       "company": "Bizimply",
       "first_seen": "2026-11-17",
@@ -959,14 +975,6 @@
       "title": "Amazon Recruitment 2026: Software Development Engineer I \u2013 PayUI (Hyderabad)",
       "track": "sde",
       "url": "https://www.jobleads.com/in/job/amazon-recruitment-2026-software-development-engineer-i-payui-hyderabad--hyderabad--e76076e413b7f9fc5faf092b7bf5678b1"
-    },
-    "ebadea56579298db": {
-      "company": "Flex",
-      "first_seen": "2026-10-11",
-      "score": 26.0,
-      "title": "Flex Hiring Freshers As Associate Software Engineer in Chennai",
-      "track": "sde",
-      "url": "https://jobsnet.in/flex-hiring-freshers-as-associate-software-engineer-in-chennai/"
     },
     "ecd3879f596b2b57": {
       "company": "Tyler Technologies",
@@ -1090,12 +1098,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 47,
-      "date": "2026-09-10",
-      "new": 12
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 57,
@@ -1629,6 +1631,12 @@
       "candidates_after_dedup": 13,
       "date": "2026-12-10",
       "new": 4
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 22,
+      "date": "2026-12-11",
+      "new": 3
     }
   ]
 }
