@@ -72,6 +72,14 @@
       "track": "qa",
       "url": "https://bebee.com/in/jobs/junior-qa-engineer-omnireach-software-private-limited-hyderabad--techmap_in_omnireach_2540"
     },
+    "1adc191dcdfd778e": {
+      "company": "Capgemini",
+      "first_seen": "2026-12-14",
+      "score": 25.1,
+      "title": "Software Engineer(Front End Developer)",
+      "track": "sde",
+      "url": "https://www.capgemini.com/in-en/jobs/606788-en_GB+sap_btp"
+    },
     "24050fd1cb3e98c1": {
       "company": "ARM",
       "first_seen": "2026-11-08",
@@ -256,6 +264,14 @@
       "track": "sde",
       "url": "https://jobgether.com/offer/6adac77b22c2644c03e0855c-junior-backend-developer-python-m-w-d-20h-stellenbeschreibung-read-description-before"
     },
+    "505586663209167c": {
+      "company": "Lights Out",
+      "first_seen": "2026-12-14",
+      "score": 60.9,
+      "title": "Junior Software Development Engineer (SDE)",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/junior-software-development-engineer-sde-at-lights-out-4500128547"
+    },
     "50a947ec355de573": {
       "company": "SynergisticIT",
       "first_seen": "2026-11-21",
@@ -303,6 +319,14 @@
       "title": "Early Career SDET (Web + Server), Find My",
       "track": "qa",
       "url": "https://hiredoor.in/jobs/early-career-sdet-web-server-find-my-9822ad"
+    },
+    "5dde37976e07c3e7": {
+      "company": "Intelacia",
+      "first_seen": "2026-12-14",
+      "score": 49.4,
+      "title": "Full Stack Software Developer",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-software-developer-at-intelacia-4500119509"
     },
     "5deefe4f0384d145": {
       "company": "Writer Job USA",
@@ -712,6 +736,14 @@
       "track": "qa",
       "url": "https://www.jobleads.com/in/job/embedded-test-engineer-entry-level--dadri--mayur-vihar--e44c2ddcfef222bd803c1543a3ea6bfd5"
     },
+    "b803f0f360484ebf": {
+      "company": "Alignerr",
+      "first_seen": "2026-12-14",
+      "score": 55.1,
+      "title": "Software Engineer (AI Training)",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-ai-training-at-alignerr-4501088781"
+    },
     "b9c7130472fe7e9b": {
       "company": "Trimble Inc.",
       "first_seen": "2026-10-28",
@@ -791,6 +823,14 @@
       "title": "Entry Level Java Developer Specializing in NLP and Deep Learning \u2013 Remote Opportunity at brighthush",
       "track": "sde",
       "url": "https://remotable.y7c.nichesite.org/remote-jobs/entry-level-java-developer-specializing-in-nlp-and-deep-learning-remote-opportunity-at-bri-1"
+    },
+    "cfe734141bc54e3d": {
+      "company": "Healthein Hub",
+      "first_seen": "2026-12-14",
+      "score": 25.1,
+      "title": "Technical Business Partner / Mobile Application Developer (Direct Equity Share | Zero Capital Investment)",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/technical-business-partner-mobile-application-developer-direct-equity-share-zero-capital-investment-at-healthein-hub-4501226838"
     },
     "d03beaad8c840be7": {
       "company": "Gruve",
@@ -1026,12 +1066,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 35,
-      "date": "2026-09-13",
-      "new": 3
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 46,
@@ -1565,6 +1599,12 @@
       "candidates_after_dedup": 5,
       "date": "2026-12-13",
       "new": 0
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 13,
+      "date": "2026-12-14",
+      "new": 5
     }
   ]
 }
