@@ -264,6 +264,14 @@
       "track": "sde",
       "url": "https://jobgether.com/offer/6adac77b22c2644c03e0855c-junior-backend-developer-python-m-w-d-20h-stellenbeschreibung-read-description-before"
     },
+    "4ffd3ba1d0d0bdfb": {
+      "company": "Apex Systems",
+      "first_seen": "2026-12-15",
+      "score": 58.9,
+      "title": "Remote Test Automation Engineer | Enterprise Quality",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/remote-test-automation-engineer-enterprise-quality--westlake--e64fb0505460a17d24aec6ca183800948"
+    },
     "505586663209167c": {
       "company": "Lights Out",
       "first_seen": "2026-12-14",
@@ -288,6 +296,14 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/software-engineer-l2-messaging-channels-team-fully-remote--united-states--ed693ce864af857fed5c455fc4cf1b107"
     },
+    "54b4c5560349cb25": {
+      "company": "Energy Jobline ZR",
+      "first_seen": "2026-12-15",
+      "score": 40.1,
+      "title": "Remote IoT Test Automation Engineer | Stock Options",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/remote-iot-test-automation-engineer-stock-options--redwood-city--e99c7b9184445fdcdf236f24e93607240"
+    },
     "5510bb4d6612c123": {
       "company": "My VA Support, Inc.",
       "first_seen": "2026-10-24",
@@ -295,6 +311,14 @@
       "title": "Junior Software Developer/Programmer (LATAM only)",
       "track": "sde",
       "url": "https://dailyremote.com/remote-job/junior-software-developer-programmer-latam-only-5785611"
+    },
+    "5552e196670bec66": {
+      "company": "Keeper Security, Inc.",
+      "first_seen": "2026-12-15",
+      "score": 43.1,
+      "title": "Remote Android SDET - Automation & CI/CD Expert",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/remote-android-sdet-automation-ci-cd-expert--united-states--ee2efe2f35da0550d550e9f4e71a501a0"
     },
     "57af4c80c2db448a": {
       "company": "Micro1",
@@ -608,6 +632,14 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/remote-mid-backend-engineer-kotlin-java-microservices--united-states--e075831d4fe8e1811604feb2221fc0bf3"
     },
+    "9acc9e7e1d148640": {
+      "company": "Jack Henry",
+      "first_seen": "2026-12-15",
+      "score": 35.7,
+      "title": "Remote Software Engineer - Test Automation & Frameworks",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/remote-software-engineer-test-automation-frameworks--springfield--e25255a8da46e3a0eb0ba04fdc6af669e"
+    },
     "9b7eab3348f27afc": {
       "company": "SheJobs Group",
       "first_seen": "2026-11-07",
@@ -680,6 +712,14 @@
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-sdet-engineer-playwright-selenium-java--cheyenne--e828eaf55ea2ecea5efb65eee09221f6d"
     },
+    "a836c9d8400ccee9": {
+      "company": "Archipelago Analytics Inc.",
+      "first_seen": "2026-12-15",
+      "score": 40.0,
+      "title": "Senior SDET: Test Automation & CI/CD Champion",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/senior-sdet-test-automation-ci-cd-champion--united-states--e95b734a53ebe10b2a1eae2c26e2d747f"
+    },
     "ae2f360feb52126c": {
       "company": "Job search",
       "first_seen": "2026-10-23",
@@ -695,6 +735,14 @@
       "title": "Remote Software Engineer Trainee - Full Stack Java/MERN",
       "track": "sde",
       "url": "https://jooble.org/jdp/8890360436555083815"
+    },
+    "b18de5538db31c39": {
+      "company": "RiseServ Inc.",
+      "first_seen": "2026-12-15",
+      "score": 49.8,
+      "title": "Senior SDET / QA Engineer",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/senior-sdet-qa-engineer--united-states--efe5cf72ae3bd8a5ce17cb3a0ed639f81"
     },
     "b2547edadb2618fd": {
       "company": "remote quest jobs",
@@ -791,6 +839,14 @@
       "title": "Software Engineer in Test (SDET) (Fully Remote)",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/software-engineer-in-test-sdet-fully-remote--united-states--e3dae30a0a7c1506b1dba773d3cf841c7"
+    },
+    "c1d82f1409d38f9b": {
+      "company": "Smartsheet Job Ads",
+      "first_seen": "2026-12-15",
+      "score": 29.9,
+      "title": "Senior Software Engineer (Backend Development)",
+      "track": "sde",
+      "url": "https://talents.vaia.com/companies/smartsheet-job-ads/remote/senior-software-engineer-backend-development-279950672/"
     },
     "c1f081a855670c0b": {
       "company": "IRIS Software Group",
@@ -1066,12 +1122,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 46,
-      "date": "2026-09-14",
-      "new": 7
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 27,
@@ -1605,6 +1655,12 @@
       "candidates_after_dedup": 13,
       "date": "2026-12-14",
       "new": 5
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 22,
+      "date": "2026-12-15",
+      "new": 7
     }
   ]
 }
