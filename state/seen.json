@@ -104,14 +104,6 @@
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-sdet-lead-automation-architect-mentorship--united-states--e952c17bdd3c5278b028245441141f611"
     },
-    "2e8c9cbcc93457a0": {
-      "company": "Navtech, Inc.",
-      "first_seen": "2026-10-16",
-      "score": 48.6,
-      "title": "URGENT NEED - \"SDET Engineer\" _ (100% REMOTE)\"",
-      "track": "qa",
-      "url": "https://www.ziprecruiter.com/c/Navtech/Job/URGENT-NEED--SDET-Engineer-_-(100-REMOTE)-/-in-Remote,US?jid=a72e9b57a62df972"
-    },
     "3257c4193226890e": {
       "company": "loanDepot",
       "first_seen": "2026-12-11",
@@ -207,14 +199,6 @@
       "title": "Java Backend Engineer - Pay-In/Out (LATAM & EU) Remote",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/java-backend-engineer-pay-in-out-latam-eu-remote--united-states--e1d4da5d2e2c737dc20dc094a4ce1e5fc"
-    },
-    "47eabdfd0f017b9c": {
-      "company": "Integrated Home Care Services, Inc.",
-      "first_seen": "2026-10-16",
-      "score": 25.7,
-      "title": "Software Development Engineer in Test",
-      "track": "qa",
-      "url": "https://www.linkedin.com/jobs/view/software-development-engineer-in-test-at-integrated-home-care-services-inc-4479798846"
     },
     "489e2fb93bf97826": {
       "company": "Houston Skilled Consultancy",
@@ -360,22 +344,6 @@
       "track": "qa",
       "url": "https://writerjobusa.wpcomstaging.com/sdet-automation-tester-beginner-level-work-from-home/"
     },
-    "610480fa57af3a84": {
-      "company": "Remotical",
-      "first_seen": "2026-10-16",
-      "score": 75.8,
-      "title": "Junior SDET",
-      "track": "qa",
-      "url": "https://remotical.0u.66ghz.com/job/junior-sdet-e4264ec9"
-    },
-    "637dd784bca2b946": {
-      "company": "HRM",
-      "first_seen": "2026-10-16",
-      "score": 35.0,
-      "title": "Backend Developer | Java EE, Spring WebFlux, Springboot",
-      "track": "sde",
-      "url": "https://jobgether.com/offer/6ac96b4949c73d7b9964fdd8-backend-developer-java-ee-spring-webflux-springboot"
-    },
     "662b0c7457a8e1d2": {
       "company": "Calm.com",
       "first_seen": "2026-11-01",
@@ -391,14 +359,6 @@
       "title": "Junior Data Scientist/Junior Java Backend Developer \u2013 Remote",
       "track": "sde",
       "url": "https://www.monster.com/job-openings/junior-data-scientist-junior-java-backend-developer-remote-atlanta-ga--4dfaa915-99d2-4c1f-a151-9f386b133d92"
-    },
-    "69a64912bfbef825": {
-      "company": "Interview Kickstart",
-      "first_seen": "2026-10-16",
-      "score": 44.0,
-      "title": "Remote SDET: AI-Driven Automation Engineer",
-      "track": "qa",
-      "url": "https://jobmesh.io/job/4481a73b-dd45-4578-891c-8db742b7a94b"
     },
     "6da0579340f79a00": {
       "company": "Cotiviti",
@@ -503,14 +463,6 @@
       "title": "Honeywell Internship 2026 Hiring Intern Bachelors Software Engineer | High Salary Tech Internship",
       "track": "sde",
       "url": "https://freshersdunia.in/honeywell-internship-2026-hiring-intern/"
-    },
-    "7ef8ee7099665176": {
-      "company": "Workiy Inc.",
-      "first_seen": "2026-10-16",
-      "score": 61.9,
-      "title": "Remote Playwright Automation Engineer (SDET)",
-      "track": "qa",
-      "url": "https://jobmesh.io/job/889d7b05-a247-4778-bc81-8e51aff6317a"
     },
     "7f33013ed4933a2c": {
       "company": "Senacor Technologies",
@@ -695,14 +647,6 @@
       "title": "Associate \u2013 Automation",
       "track": "qa",
       "url": "https://careers.neolytix.com/apply/cpTwcChJ77/Associate-Automation"
-    },
-    "a463da30bf0db600": {
-      "company": "JobFlow",
-      "first_seen": "2026-10-16",
-      "score": 60.1,
-      "title": "junior data scientist /AI engineer/Java Developer",
-      "track": "sde",
-      "url": "https://jobflow.r3k.liveblog365.com/remote-jobs/junior-data-scientist-ai-engineer-java-developer-0d65b335"
     },
     "a7741397951099ed": {
       "company": "Cognizant Technology Solutions Corporation",
@@ -968,14 +912,6 @@
       "track": "qa",
       "url": "https://us.trabajo.org/job-28646-b048c3f67cc2c74c323fb027274dfbfe"
     },
-    "e124fe08879eadda": {
-      "company": "Aviatrix",
-      "first_seen": "2026-10-16",
-      "score": 55.7,
-      "title": "Senior MTS SDET, Test Infrastructure",
-      "track": "qa",
-      "url": "https://www.linkedin.com/jobs/view/senior-mts-sdet-test-infrastructure-at-aviatrix-4478854064"
-    },
     "e3e997b41701e3bb": {
       "company": "monzoreferrals",
       "first_seen": "2026-12-03",
@@ -1122,12 +1058,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 27,
-      "date": "2026-09-15",
-      "new": 4
-    },
     {
       "api_requests": 5,
       "candidates_after_dedup": 1,
@@ -1661,6 +1591,12 @@
       "candidates_after_dedup": 22,
       "date": "2026-12-15",
       "new": 7
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 3,
+      "date": "2026-12-16",
+      "new": 0
     }
   ]
 }
