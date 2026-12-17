@@ -1059,12 +1059,6 @@
   },
   "runs": [
     {
-      "api_requests": 5,
-      "candidates_after_dedup": 1,
-      "date": "2026-09-16",
-      "new": 0
-    },
-    {
       "api_requests": 6,
       "candidates_after_dedup": 5,
       "date": "2026-09-17",
@@ -1596,6 +1590,12 @@
       "api_requests": 6,
       "candidates_after_dedup": 3,
       "date": "2026-12-16",
+      "new": 0
+    },
+    {
+      "api_requests": 5,
+      "candidates_after_dedup": 1,
+      "date": "2026-12-17",
       "new": 0
     }
   ]
