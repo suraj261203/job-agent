@@ -192,6 +192,14 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/remote-software-engineer-build-refactor-for-ai-tasks--united-states--e5ad1310fa579f66128d1f10644186eb5"
     },
+    "44122c9e67446d92": {
+      "company": "Bank of America",
+      "first_seen": "2026-12-18",
+      "score": 39.1,
+      "title": "Software Engineer",
+      "track": "sde",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26045561/software-engineer-multiple-locations"
+    },
     "44411d506aad8c88": {
       "company": "M8l",
       "first_seen": "2026-11-21",
@@ -872,6 +880,14 @@
       "track": "qa",
       "url": "https://jobgether.com/offer/6afb3e0d8acd9c1f9b19bbc4-senior-sdet-software-development-engineer-in-test"
     },
+    "d5d4647d53beea15": {
+      "company": "Stacknoble",
+      "first_seen": "2026-12-18",
+      "score": 63.8,
+      "title": "Java Full Stack Trainer",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/java-full-stack-trainer-at-stacknoble-4502139407"
+    },
     "d920f56e7b3b7240": {
       "company": "Capital One",
       "first_seen": "2026-10-23",
@@ -911,6 +927,14 @@
       "title": "SDET AI Lead/Senior/Junior",
       "track": "qa",
       "url": "https://us.trabajo.org/job-28646-b048c3f67cc2c74c323fb027274dfbfe"
+    },
+    "e17937862b4c59a3": {
+      "company": "Gartner Careers",
+      "first_seen": "2026-12-18",
+      "score": 48.8,
+      "title": "Software Engineer - Java",
+      "track": "sde",
+      "url": "https://jobs.gartner.com/jobs/job/116466-software-engineer-java/"
     },
     "e3e997b41701e3bb": {
       "company": "monzoreferrals",
@@ -1058,12 +1082,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 5,
-      "date": "2026-09-17",
-      "new": 3
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 12,
@@ -1597,6 +1615,12 @@
       "candidates_after_dedup": 1,
       "date": "2026-12-17",
       "new": 0
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 14,
+      "date": "2026-12-18",
+      "new": 3
     }
   ]
 }
