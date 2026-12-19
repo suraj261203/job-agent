@@ -104,6 +104,14 @@
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-sdet-lead-automation-architect-mentorship--united-states--e952c17bdd3c5278b028245441141f611"
     },
+    "2e8c9cbcc93457a0": {
+      "company": "Navtech, Inc.",
+      "first_seen": "2026-12-19",
+      "score": 48.6,
+      "title": "URGENT NEED - \"SDET Engineer\" _ (100% REMOTE)\"",
+      "track": "qa",
+      "url": "https://www.ziprecruiter.com/c/Navtech/Job/URGENT-NEED--SDET-Engineer-_-(100-REMOTE)-/-in-Remote,US?jid=a72e9b57a62df972"
+    },
     "3257c4193226890e": {
       "company": "loanDepot",
       "first_seen": "2026-12-11",
@@ -352,6 +360,22 @@
       "track": "qa",
       "url": "https://writerjobusa.wpcomstaging.com/sdet-automation-tester-beginner-level-work-from-home/"
     },
+    "5f95517999e5aab7": {
+      "company": "Akamai Technologies",
+      "first_seen": "2026-12-19",
+      "score": 75.0,
+      "title": "Software Development Engineer in Test II",
+      "track": "qa",
+      "url": "https://jobgether.com/offer/6b22768a01fb81cd01675575-software-development-engineer-in-test-ii"
+    },
+    "6365d14e33d9c19a": {
+      "company": "P99Soft",
+      "first_seen": "2026-12-19",
+      "score": 36.7,
+      "title": "Junior QA Engineer: Automation Testing",
+      "track": "qa",
+      "url": "https://qajobsindia.com/job/junior-qa-engineer-automation-testing-job-in-hyderabad-telangana-0-2-years-dec-18/"
+    },
     "662b0c7457a8e1d2": {
       "company": "Calm.com",
       "first_seen": "2026-11-01",
@@ -407,6 +431,14 @@
       "title": "SDET / QA Automation Engineer - Playwright, Selenium, Java & Functional Testing",
       "track": "qa",
       "url": "https://www.adzuna.com/details/5945861430"
+    },
+    "724c0eef740b77b7": {
+      "company": "BairesDev",
+      "first_seen": "2026-12-19",
+      "score": 46.1,
+      "title": "Senior SDET - Distributed Systems (Remote & Flexible)",
+      "track": "qa",
+      "url": "https://www.jobleads.com/us/job/senior-sdet-distributed-systems-remote-flexible--united-states--eaf84704dfb85a2bf80c8be450c780227"
     },
     "7490c801c6bed0d4": {
       "company": "Innocv Solutions",
@@ -591,6 +623,14 @@
       "title": "Remote Mid Backend Engineer (Kotlin/Java) \u2013 Microservices",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/remote-mid-backend-engineer-kotlin-java-microservices--united-states--e075831d4fe8e1811604feb2221fc0bf3"
+    },
+    "9a1661df42b21635": {
+      "company": "RBS, INC.",
+      "first_seen": "2026-12-19",
+      "score": 42.1,
+      "title": "SDET (Front End)",
+      "track": "qa",
+      "url": "https://talents.vaia.com/companies/rbs-inc/new-york/sdet-front-end-280434534/"
     },
     "9acc9e7e1d148640": {
       "company": "Jack Henry",
@@ -807,6 +847,14 @@
       "title": "Software Engineer - HCM",
       "track": "sde",
       "url": "https://jobgether.com/offer/6aeaa7451c8aea01fb7e32bc-software-engineer---hcm"
+    },
+    "c47753485c88c31e": {
+      "company": "HiresRight",
+      "first_seen": "2026-12-19",
+      "score": 40.9,
+      "title": "Back-End Developer",
+      "track": "sde",
+      "url": "https://www.monster.com/job-openings/back-end-developer-chicago-il--71326de1-11d5-4d49-bf3b-589f579c0c13"
     },
     "c47c4e32c82d388c": {
       "company": "Pulsara",
@@ -1082,12 +1130,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 12,
-      "date": "2026-09-18",
-      "new": 5
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 4,
@@ -1621,6 +1663,12 @@
       "candidates_after_dedup": 14,
       "date": "2026-12-18",
       "new": 3
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 20,
+      "date": "2026-12-19",
+      "new": 6
     }
   ]
 }
