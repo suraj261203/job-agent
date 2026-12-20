@@ -416,14 +416,6 @@
       "track": "sde",
       "url": "https://www.ziprecruiter.com/c/Navtech/Job/Urgent-Need-:-GO-and-Java-Backend-Developer-:-Cincinnati-OH,-Remote-:-6+-Months/-in-Remote,US?jid=18c4c822df1ccf7a"
     },
-    "71bcaae7852f9ffd": {
-      "company": "Bright Vision Technologies",
-      "first_seen": "2026-10-20",
-      "score": 32.1,
-      "title": "Senior SDET Engineer Remote Test Automation Leader",
-      "track": "qa",
-      "url": "https://www.jobleads.com/us/job/senior-sdet-engineer-remote-test-automation-leader--united-states--ec4e6954ed31ed87ba2e35856d173c687"
-    },
     "71d34bc24a448bad": {
       "company": "Cognizant",
       "first_seen": "2026-11-01",
@@ -463,14 +455,6 @@
       "title": "Oracle Hiring 2026: Application Software Engineer 1 (Oracle Health / Millennium) | Bengaluru (Job ID 344317)",
       "track": "sde",
       "url": "https://www.jobleads.com/in/job/oracle-hiring-2026-application-software-engineer-1-oracle-health-millennium-bengaluru-job-id-344317--bengaluru--e6c66faeeede0ddd3c90efa2abbe94918"
-    },
-    "75e8e9e53105b187": {
-      "company": "RemoteJobsOne",
-      "first_seen": "2026-10-20",
-      "score": 41.1,
-      "title": "Remote Backend Engineer for AI Training Tasks (Contract)",
-      "track": "sde",
-      "url": "https://www.jobleads.com/us/job/remote-backend-engineer-for-ai-training-tasks-contract--atlanta--e6d53fdf250218c7dd4e185adf41add2b"
     },
     "772b27ac27f982d9": {
       "company": "What We Do Matters",
@@ -567,14 +551,6 @@
       "title": "Java Developer (Spot Trading/Derivatives/Trading Link)",
       "track": "sde",
       "url": "https://tt3labs.com/en/job/java-developer-spot-tradingderivativestr-mwadock8"
-    },
-    "8f5fd2b19f0cf137": {
-      "company": "The Whiteam",
-      "first_seen": "2026-10-20",
-      "score": 57.8,
-      "title": "Senior Full Stack Developer (AI-Native Engineering) \u2013 Java / Spring Boot / Angular",
-      "track": "sde",
-      "url": "https://jobgether.com/offer/6ad2b3cc49c73d7b998af6ad-senior-full-stack-developer-ai-native-engineering---java-spring-boot-angular"
     },
     "91375e36c49e78d1": {
       "company": "Syms Strategic Group, LLC (SSG)",
@@ -679,14 +655,6 @@
       "title": "SDET / Tools Engineer, Middle",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/sdet-tools-engineer-middle--united-states--e15385caa1ba0919ab2619c346954548f"
-    },
-    "a3d8a68b8dcdd156": {
-      "company": "Apex Informatics",
-      "first_seen": "2026-10-20",
-      "score": 44.4,
-      "title": "Java Golang Developer",
-      "track": "sde",
-      "url": "https://www.ziprecruiter.com/c/Apex-Informatics/Job/Java-Golang-Developer/-in-Remote,US?jid=ff9377ff80ee0069"
     },
     "a449d4b8c9980e5d": {
       "company": "Neolytix",
@@ -1064,14 +1032,6 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/junior-golang-backend-engineer-remote-relocation-support--united-states--eb96db0d6e9a64795ac52b14b0650d32b"
     },
-    "f18b4440f38c1cfe": {
-      "company": "Cresteo",
-      "first_seen": "2026-10-20",
-      "score": 32.4,
-      "title": "Backend Engineer (Go/Java) \u2014 Scalable, Event-Driven Systems",
-      "track": "sde",
-      "url": "https://www.jobleads.com/us/job/backend-engineer-go-java-scalable-event-driven-systems--united-states--e0efd3277c94fae9e99f071bfbf04b6a8"
-    },
     "f2ad12cc0ad3df6e": {
       "company": "Capgemini",
       "first_seen": "2026-12-06",
@@ -1130,12 +1090,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 4,
-      "date": "2026-09-19",
-      "new": 0
-    },
     {
       "api_requests": 5,
       "candidates_after_dedup": 1,
@@ -1669,6 +1623,12 @@
       "candidates_after_dedup": 20,
       "date": "2026-12-19",
       "new": 6
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 2,
+      "date": "2026-12-20",
+      "new": 0
     }
   ]
 }
