@@ -712,6 +712,14 @@
       "track": "qa",
       "url": "https://us.remotejobs.dedyn.io/job/remote-quality-assurance-software-development-engineer-in-test-sdet-4cd9a0ac"
     },
+    "b28995e4906b1322": {
+      "company": "Chamunda Tech Net Services Private Limited",
+      "first_seen": "2026-12-22",
+      "score": 40.6,
+      "title": "Software Tester Trainee",
+      "track": "qa",
+      "url": "https://apna.co/job/mumbai-bombay/software-tester-trainee-172764719"
+    },
     "b3e4beb956cfe3ff": {
       "company": "VisiLean Ltd",
       "first_seen": "2026-12-06",
@@ -1090,12 +1098,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 7,
-      "date": "2026-09-21",
-      "new": 3
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 20,
@@ -1629,6 +1631,12 @@
       "candidates_after_dedup": 2,
       "date": "2026-12-21",
       "new": 0
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 12,
+      "date": "2026-12-22",
+      "new": 1
     }
   ]
 }
