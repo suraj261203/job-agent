@@ -128,6 +128,14 @@
       "track": "qa",
       "url": "https://jobs.digitalhire.com/job-listing/opening/2FT0y69AgXR82vnERU3SV0"
     },
+    "33b5a64b1107a0e5": {
+      "company": "SynergisticIT",
+      "first_seen": "2026-12-23",
+      "score": 55.0,
+      "title": "Junior Software Engineer (Remote)",
+      "track": "sde",
+      "url": "https://talents.vaia.com/companies/synergisticit/houston/junior-software-engineer-remote-285553701/"
+    },
     "350e9485e0539f06": {
       "company": "Open Systems Inc.",
       "first_seen": "2026-11-25",
@@ -344,6 +352,14 @@
       "track": "qa",
       "url": "https://hiredoor.in/jobs/early-career-sdet-web-server-find-my-9822ad"
     },
+    "5bc1d11aa2b4f1ca": {
+      "company": "SynergisticIT",
+      "first_seen": "2026-12-23",
+      "score": 47.4,
+      "title": "Remote junior java developer/Data analyst",
+      "track": "sde",
+      "url": "https://talents.vaia.com/companies/synergisticit/sacramento/remote-junior-java-developer-data-analyst-285553715/"
+    },
     "5dde37976e07c3e7": {
       "company": "Intelacia",
       "first_seen": "2026-12-14",
@@ -367,6 +383,14 @@
       "title": "Software Development Engineer in Test II",
       "track": "qa",
       "url": "https://jobgether.com/offer/6b22768a01fb81cd01675575-software-development-engineer-in-test-ii"
+    },
+    "6246c85e97705dfa": {
+      "company": "Macadam",
+      "first_seen": "2026-12-23",
+      "score": 40.8,
+      "title": "Remote Jr Java full stack Developer/ software programmer/Data Analyst/Data Scientists",
+      "track": "sde",
+      "url": "https://www.monster.com/job-openings/remote-jr-java-full-stack-developer-software-programmer-data-analyst-data-scientists-los-angeles-ca--3f1fa859-7a78-4cc5-9f74-1fad15630404"
     },
     "6365d14e33d9c19a": {
       "company": "P99Soft",
@@ -480,14 +504,6 @@
       "track": "qa",
       "url": "https://us.remotejobs.dedyn.io/job/3388820"
     },
-    "7cf99e46127a7e8a": {
-      "company": "Freshers Dunia",
-      "first_seen": "2026-10-23",
-      "score": 29.0,
-      "title": "Honeywell Internship 2026 Hiring Intern Bachelors Software Engineer | High Salary Tech Internship",
-      "track": "sde",
-      "url": "https://freshersdunia.in/honeywell-internship-2026-hiring-intern/"
-    },
     "7f33013ed4933a2c": {
       "company": "Senacor Technologies",
       "first_seen": "2026-11-13",
@@ -495,6 +511,14 @@
       "title": "Java developer f\u00fcr Unternehmensanwendungen",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/java-developer-fur-unternehmensanwendungen--united-states--e9f7a3ddb04889ede515aa845e68d5d91"
+    },
+    "8037eacbccde976a": {
+      "company": "SynergisticIT",
+      "first_seen": "2026-12-23",
+      "score": 69.8,
+      "title": "Java/Backend Developer - Remote",
+      "track": "sde",
+      "url": "https://talents.vaia.com/companies/synergisticit/cleveland/java-backend-developer-remote-285553779/"
     },
     "8060b4fb281f1bb5": {
       "company": "sistemasgl",
@@ -551,6 +575,14 @@
       "title": "Java Developer (Spot Trading/Derivatives/Trading Link)",
       "track": "sde",
       "url": "https://tt3labs.com/en/job/java-developer-spot-tradingderivativestr-mwadock8"
+    },
+    "8d189d8b55bee0ba": {
+      "company": "SynergisticIT",
+      "first_seen": "2026-12-23",
+      "score": 65.8,
+      "title": "Remote Software Developer - Junior",
+      "track": "sde",
+      "url": "https://lensa.com/job-v1/synergisticit/remote/junior-software-developer/75206db315865a78abd0686917ab571e"
     },
     "91375e36c49e78d1": {
       "company": "Syms Strategic Group, LLC (SSG)",
@@ -616,6 +648,14 @@
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-software-engineer-test-automation-frameworks--springfield--e25255a8da46e3a0eb0ba04fdc6af669e"
     },
+    "9af1580dffce0d39": {
+      "company": "Trebecon LLC",
+      "first_seen": "2026-12-23",
+      "score": 45.1,
+      "title": "Java Developer -- 100% Remote -- Only W2",
+      "track": "sde",
+      "url": "https://www.dice.com/job-detail/403d91aa-6a39-4c82-8e91-9c2d30571428"
+    },
     "9b7eab3348f27afc": {
       "company": "SheJobs Group",
       "first_seen": "2026-11-07",
@@ -679,14 +719,6 @@
       "title": "Senior SDET: Test Automation & CI/CD Champion",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/senior-sdet-test-automation-ci-cd-champion--united-states--e95b734a53ebe10b2a1eae2c26e2d747f"
-    },
-    "ae2f360feb52126c": {
-      "company": "Job search",
-      "first_seen": "2026-10-23",
-      "score": 29.0,
-      "title": "PLC Software Engineer (Freshers / Entry Level)",
-      "track": "sde",
-      "url": "https://www.freshersbridge.in/jobs/plc-software-engineer-job-search"
     },
     "b02687f98f304771": {
       "company": "Per Scholas",
@@ -767,14 +799,6 @@
       "title": "Remote SDET \u2014 Supplier Exchange Automation",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-sdet-supplier-exchange-automation--knoxville--ef2685387228850d95a4d1ba2b2d2b674"
-    },
-    "bb6be88e31b270f0": {
-      "company": "The Trade Desk",
-      "first_seen": "2026-10-23",
-      "score": 30.9,
-      "title": "2026 India Software Engineering Internship",
-      "track": "sde",
-      "url": "https://in.jooble.org/jdp/820675034050193254"
     },
     "bb9abb6c12e2f4d0": {
       "company": "Siemens",
@@ -911,14 +935,6 @@
       "title": "Java Full Stack Trainer",
       "track": "sde",
       "url": "https://in.linkedin.com/jobs/view/java-full-stack-trainer-at-stacknoble-4502139407"
-    },
-    "d920f56e7b3b7240": {
-      "company": "Capital One",
-      "first_seen": "2026-10-23",
-      "score": 43.8,
-      "title": "Principal Associate, Software Engineering",
-      "track": "sde",
-      "url": "https://www.capitalonecareers.com/job/bengaluru/principal-associate-software-engineering/1732/102201125168"
     },
     "db726753c4f0fd16": {
       "company": "Polymarket",
@@ -1098,12 +1114,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 20,
-      "date": "2026-09-22",
-      "new": 7
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 2,
@@ -1637,6 +1647,12 @@
       "candidates_after_dedup": 12,
       "date": "2026-12-22",
       "new": 1
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 13,
+      "date": "2026-12-23",
+      "new": 6
     }
   ]
 }
