@@ -32,14 +32,6 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/remote-senior-java-backend-engineer-ai-driven-data-platform--united-states--e114fcac34e134d824b31b7a8914fde43"
     },
-    "119969c9464bcaee": {
-      "company": "Kobie",
-      "first_seen": "2026-10-24",
-      "score": 34.7,
-      "title": "Remote SDET: Automation\u2011Driven QA Engineer",
-      "track": "qa",
-      "url": "https://www.jobleads.com/us/job/remote-sdet-automation-driven-qa-engineer--dallas--eff279ecdea966961c9264f9c5294b5a1"
-    },
     "147924bce51e2b19": {
       "company": "Wiley Edge",
       "first_seen": "2026-11-21",
@@ -296,14 +288,6 @@
       "track": "sde",
       "url": "https://www.monster.com/job-openings/junior-java-developer-junior-generative-ai-engineer-remote-san-jose-ca--442c08f1-c7cc-48ab-80eb-c2f12a40ed00"
     },
-    "545e6cbf9b323851": {
-      "company": "Twilio Inc.",
-      "first_seen": "2026-10-24",
-      "score": 27.0,
-      "title": "Software Engineer (L2) Messaging Channels Team (Fully Remote)",
-      "track": "sde",
-      "url": "https://www.jobleads.com/us/job/software-engineer-l2-messaging-channels-team-fully-remote--united-states--ed693ce864af857fed5c455fc4cf1b107"
-    },
     "54b4c5560349cb25": {
       "company": "Energy Jobline ZR",
       "first_seen": "2026-12-15",
@@ -311,14 +295,6 @@
       "title": "Remote IoT Test Automation Engineer | Stock Options",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/remote-iot-test-automation-engineer-stock-options--redwood-city--e99c7b9184445fdcdf236f24e93607240"
-    },
-    "5510bb4d6612c123": {
-      "company": "My VA Support, Inc.",
-      "first_seen": "2026-10-24",
-      "score": 66.0,
-      "title": "Junior Software Developer/Programmer (LATAM only)",
-      "track": "sde",
-      "url": "https://dailyremote.com/remote-job/junior-software-developer-programmer-latam-only-5785611"
     },
     "5552e196670bec66": {
       "company": "Keeper Security, Inc.",
@@ -608,14 +584,6 @@
       "track": "qa",
       "url": "https://www.linkedin.com/jobs/view/salesforce-qa-automation-with-selenium-playwright-at-smart-it-frame-llc-4494054368"
     },
-    "93705b4213d16bff": {
-      "company": "remote quest jobs",
-      "first_seen": "2026-10-24",
-      "score": 30.3,
-      "title": "Senior SDET - Test Automation & Performance Engineering | Contract | Remote US New reputed company",
-      "track": "qa",
-      "url": "https://us.remotejobs.dedyn.io/job/senior-sdet-test-automation-performance-engineering-contract-remote-us-new-usa-remote-2"
-    },
     "9397b35bbc2cb9fd": {
       "company": "Bright Vision Technologies",
       "first_seen": "2026-11-13",
@@ -824,14 +792,6 @@
       "track": "sde",
       "url": "https://us.remotejobs.dedyn.io/job/backend-java-developer-remote-83701477"
     },
-    "c039b177d0508701": {
-      "company": "Clara",
-      "first_seen": "2026-10-24",
-      "score": 43.1,
-      "title": "Software Engineer in Test (SDET) (Fully Remote)",
-      "track": "qa",
-      "url": "https://www.jobleads.com/us/job/software-engineer-in-test-sdet-fully-remote--united-states--e3dae30a0a7c1506b1dba773d3cf841c7"
-    },
     "c1d82f1409d38f9b": {
       "company": "Smartsheet Job Ads",
       "first_seen": "2026-12-15",
@@ -903,14 +863,6 @@
       "title": "Software Engineer - C#",
       "track": "sde",
       "url": "https://in.linkedin.com/jobs/view/software-engineer-c%23-at-quest-global-4497143614"
-    },
-    "d24ad46ed0840584": {
-      "company": "Automation Anywhere",
-      "first_seen": "2026-10-24",
-      "score": 68.9,
-      "title": "SDET",
-      "track": "qa",
-      "url": "https://jobgether.com/offer/6ad92ef7a8fae18ba2dbaf7b-sdet"
     },
     "d36884eea5515389": {
       "company": "Leonardo DRS, Inc.",
@@ -1114,12 +1066,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 2,
-      "date": "2026-09-23",
-      "new": 0
-    },
     {
       "api_requests": 5,
       "candidates_after_dedup": 3,
@@ -1653,6 +1599,12 @@
       "candidates_after_dedup": 13,
       "date": "2026-12-23",
       "new": 6
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 1,
+      "date": "2026-12-24",
+      "new": 0
     }
   ]
 }
