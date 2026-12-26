@@ -88,6 +88,14 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/senior-backend-engineer-real-time-adtech-rtb--united-states--e71802909b81a20b2ecdd5381faa30224"
     },
+    "277243eeea88ab09": {
+      "company": "Antino",
+      "first_seen": "2026-12-26",
+      "score": 55.1,
+      "title": "Software Development Engineer ( Backend SDE-1 )",
+      "track": "sde",
+      "url": "https://wellfound.com/jobs/5382682-software-development-engineer-backend-sde-1"
+    },
     "28292104bf3fd858": {
       "company": "BairesDev",
       "first_seen": "2026-11-29",
@@ -480,6 +488,14 @@
       "track": "qa",
       "url": "https://us.remotejobs.dedyn.io/job/3388820"
     },
+    "7eb466adaa22f1a9": {
+      "company": "Capgemini",
+      "first_seen": "2026-12-26",
+      "score": 43.4,
+      "title": "Graduate Software Developer",
+      "track": "sde",
+      "url": "https://www.joblaggayi.in/jobs/graduate-software-developer-5cc328"
+    },
     "7f33013ed4933a2c": {
       "company": "Senacor Technologies",
       "first_seen": "2026-11-13",
@@ -647,6 +663,14 @@
       "title": "SDET-AI Tools",
       "track": "qa",
       "url": "https://www.jobleads.com/in/job/sdet-ai-tools--hyderabad--e27ef06802d6dbd9e46baa6cff22e0151"
+    },
+    "a1fa415723b79d8b": {
+      "company": "Omnireach",
+      "first_seen": "2026-12-26",
+      "score": 77.4,
+      "title": "Junior QA Automation Engineer (Tech & AI)",
+      "track": "qa",
+      "url": "https://www.shine.com/jobs/junior-qa-automation-engineer-tech-ai/omnireach/20410340?jobtype=cr&position_in_results=34"
     },
     "a31fc56fcb72003f": {
       "company": "Vouched",
@@ -1066,12 +1090,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 7,
-      "date": "2026-09-25",
-      "new": 3
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 13,
@@ -1605,6 +1623,12 @@
       "candidates_after_dedup": 0,
       "date": "2026-12-25",
       "new": 0
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 10,
+      "date": "2026-12-26",
+      "new": 3
     }
   ]
 }
