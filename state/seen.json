@@ -72,6 +72,14 @@
       "track": "sde",
       "url": "https://www.capgemini.com/in-en/jobs/606788-en_GB+sap_btp"
     },
+    "1f2fab0915d73fa2": {
+      "company": "Jobfern",
+      "first_seen": "2026-12-27",
+      "score": 26.3,
+      "title": "[Remote] Full Stack Developer (Javascript)",
+      "track": "sde",
+      "url": "https://1812.7s.ct.ws/job/remote-full-stack-developer-javascript-2"
+    },
     "24050fd1cb3e98c1": {
       "company": "ARM",
       "first_seen": "2026-11-08",
@@ -175,6 +183,14 @@
       "title": "Semi Senior SDET - Remote Work | REF#303136",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/semi-senior-sdet-remote-work-ref-303136--united-states--ea8bbd4629c178c795ebc57d8b14acf6b"
+    },
+    "410c793e542630e6": {
+      "company": "Damco",
+      "first_seen": "2026-12-27",
+      "score": 58.2,
+      "title": "Java fullstack Developer",
+      "track": "sde",
+      "url": "https://talents.vaia.com/companies/damco/whippany/java-fullstack-developer-285564956/"
     },
     "41b53cc3266616e9": {
       "company": "SCRYPT",
@@ -295,6 +311,14 @@
       "title": "Junior Java Developer/Junior Generative AI Engineer \u2013 Remote",
       "track": "sde",
       "url": "https://www.monster.com/job-openings/junior-java-developer-junior-generative-ai-engineer-remote-san-jose-ca--442c08f1-c7cc-48ab-80eb-c2f12a40ed00"
+    },
+    "52e01bcc2eebbc29": {
+      "company": "Thermo Fisher Scientific",
+      "first_seen": "2026-12-27",
+      "score": 39.1,
+      "title": "Software Test Developer I",
+      "track": "qa",
+      "url": "https://www.joblaggayi.in/jobs/software-test-developer-i-a3b2cd"
     },
     "54b4c5560349cb25": {
       "company": "Energy Jobline ZR",
@@ -560,6 +584,14 @@
       "track": "sde",
       "url": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-zenner-india-4496281255"
     },
+    "89b2378d7978111b": {
+      "company": "SynergisticIT",
+      "first_seen": "2026-12-27",
+      "score": 47.4,
+      "title": "entry level java spring boot developer-remote-Data scientisit",
+      "track": "sde",
+      "url": "https://talents.vaia.com/companies/synergisticit/tempe/entry-level-java-spring-boot-developer-remote-data-scientisit-285553789/"
+    },
     "8aa97cbd9d6973f3": {
       "company": "MSX.com",
       "first_seen": "2026-11-13",
@@ -615,6 +647,14 @@
       "title": "Remote Mid Backend Engineer (Kotlin/Java) \u2013 Microservices",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/remote-mid-backend-engineer-kotlin-java-microservices--united-states--e075831d4fe8e1811604feb2221fc0bf3"
+    },
+    "94d51b02015d5ad6": {
+      "company": "SynergisticIT",
+      "first_seen": "2026-12-27",
+      "score": 57.1,
+      "title": "Junior java developer spring boot /Data engineer/BI Analyst-Remote",
+      "track": "sde",
+      "url": "https://talents.vaia.com/companies/synergisticit/bellevue/junior-java-developer-spring-boot-data-engineer-bi-analyst-remote-285553556/"
     },
     "9a1661df42b21635": {
       "company": "RBS, INC.",
@@ -808,6 +848,14 @@
       "track": "sde",
       "url": "https://www.freshersbridge.in/jobs/software-engineer-intern-coy"
     },
+    "bbe6923bfd6f8c9a": {
+      "company": "SynergisticIT",
+      "first_seen": "2026-12-27",
+      "score": 47.4,
+      "title": "Entry Level Python Developer (Remote)",
+      "track": "sde",
+      "url": "https://talents.vaia.com/companies/synergisticit/indianapolis/entry-level-python-developer-remote-286119659/"
+    },
     "bf564a3cc56d6b96": {
       "company": "remote quest jobs",
       "first_seen": "2026-11-21",
@@ -960,14 +1008,6 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/backend-engineer-ii-remote-uk-flexible-hours-stock--united-states--e0b801d8f97088b517632abdaab2fb809"
     },
-    "e7883450dbd063dd": {
-      "company": "Cisco",
-      "first_seen": "2026-10-27",
-      "score": 26.0,
-      "title": "Software Engineer Trainee \u2013 Technical Graduate Apprentice (India UHR)",
-      "track": "sde",
-      "url": "https://freshershunt.in/cisco-apprentice-2026/"
-    },
     "ea2e5bf69c58afd6": {
       "company": "Skills Agency",
       "first_seen": "2026-11-28",
@@ -1090,12 +1130,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 13,
-      "date": "2026-09-26",
-      "new": 6
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 2,
@@ -1629,6 +1663,12 @@
       "candidates_after_dedup": 10,
       "date": "2026-12-26",
       "new": 3
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 11,
+      "date": "2026-12-27",
+      "new": 6
     }
   ]
 }
