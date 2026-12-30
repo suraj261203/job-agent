@@ -24,6 +24,14 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/remote-backend-engineer-scale-apis-optimize-performance--united-states--ed99f65b9d3d9c4fc06f6129e728c72c5"
     },
+    "0f2c5fae43a4a6c5": {
+      "company": "Alignerr",
+      "first_seen": "2026-12-30",
+      "score": 26.0,
+      "title": "Software Engineer \u2013 AI Coding Project (Remote Contract)",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-ai-coding-project-remote-contract-at-alignerr-4507305272"
+    },
     "1054fd16f3b64dd2": {
       "company": "Truelogic Software LLC",
       "first_seen": "2026-11-01",
@@ -31,6 +39,14 @@
       "title": "Remote Senior Java Backend Engineer | AI-Driven Data Platform",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/remote-senior-java-backend-engineer-ai-driven-data-platform--united-states--e114fcac34e134d824b31b7a8914fde43"
+    },
+    "11912246857a7e31": {
+      "company": "Barclays",
+      "first_seen": "2026-12-30",
+      "score": 46.0,
+      "title": "API Software Engineer - AVP",
+      "track": "sde",
+      "url": "https://search.jobs.barclays/job/bengaluru/api-software-engineer-avp/13015/102293927296"
     },
     "147924bce51e2b19": {
       "company": "Wiley Edge",
@@ -904,6 +920,14 @@
       "track": "sde",
       "url": "https://in.linkedin.com/jobs/view/technical-business-partner-mobile-application-developer-direct-equity-share-zero-capital-investment-at-healthein-hub-4501226838"
     },
+    "d0f7ab90cef77a2e": {
+      "company": "Endpoint Clinical",
+      "first_seen": "2026-12-30",
+      "score": 26.4,
+      "title": "Software Developer, AI",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/software-developer-ai-at-endpoint-clinical-4507076241"
+    },
     "d1d62b97f3d76b45": {
       "company": "Quest Global",
       "first_seen": "2026-12-06",
@@ -919,6 +943,14 @@
       "title": "Senior Software Engineer - UI-Focused Full-Stack - Full-time",
       "track": "sde",
       "url": "https://www.snagajob.com/jobs/1305286827"
+    },
+    "d471bd993faecdff": {
+      "company": "DynaMiles Tech",
+      "first_seen": "2026-12-30",
+      "score": 42.8,
+      "title": "Full Stack Engineer",
+      "track": "sde",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-dynamiles-tech-4505047558"
     },
     "d519b56b4d8b49ef": {
       "company": "Bizimply",
@@ -1090,12 +1122,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 6,
-      "date": "2026-09-29",
-      "new": 2
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 16,
@@ -1629,6 +1655,12 @@
       "candidates_after_dedup": 3,
       "date": "2026-12-29",
       "new": 0
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 14,
+      "date": "2026-12-30",
+      "new": 4
     }
   ]
 }
