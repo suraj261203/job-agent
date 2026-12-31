@@ -464,6 +464,14 @@
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/senior-sdet-distributed-systems-remote-flexible--united-states--eaf84704dfb85a2bf80c8be450c780227"
     },
+    "727f5550d3723595": {
+      "company": "Jobfern",
+      "first_seen": "2026-12-31",
+      "score": 50.0,
+      "title": "[Remote] Backend Developer \u2013 Go",
+      "track": "sde",
+      "url": "https://1812.7s.ct.ws/job/remote-backend-developer-go"
+    },
     "7490c801c6bed0d4": {
       "company": "Innocv Solutions",
       "first_seen": "2026-11-21",
@@ -632,6 +640,14 @@
       "track": "qa",
       "url": "https://www.linkedin.com/jobs/view/salesforce-qa-automation-with-selenium-playwright-at-smart-it-frame-llc-4494054368"
     },
+    "9258fcc7affb9ad4": {
+      "company": "Jobfern",
+      "first_seen": "2026-12-31",
+      "score": 30.4,
+      "title": "junior data scientist/java backend developer",
+      "track": "sde",
+      "url": "https://1812.7s.ct.ws/job/junior-data-scientist-java-backend-developer-4e28acf1"
+    },
     "9397b35bbc2cb9fd": {
       "company": "Bright Vision Technologies",
       "first_seen": "2026-11-13",
@@ -696,6 +712,14 @@
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/go-backend-engineer-contractor-mexico-argentina-microservices--united-states--e147d60fae337003d51c5f2ce13dfc449"
     },
+    "9e62f4b4ec335013": {
+      "company": "Jobfern",
+      "first_seen": "2026-12-31",
+      "score": 52.4,
+      "title": "remote junior java spring boot developer/Data Analyst",
+      "track": "sde",
+      "url": "https://1812.7s.ct.ws/job/remote-junior-java-spring-boot-developer-data-analyst-2-1"
+    },
     "a1340aa897ae90ee": {
       "company": "LiveMindz Inc.",
       "first_seen": "2026-12-01",
@@ -727,6 +751,14 @@
       "title": "SDET / Tools Engineer, Middle",
       "track": "qa",
       "url": "https://www.jobleads.com/us/job/sdet-tools-engineer-middle--united-states--e15385caa1ba0919ab2619c346954548f"
+    },
+    "a3d8a68b8dcdd156": {
+      "company": "Apex Informatics",
+      "first_seen": "2026-12-31",
+      "score": 47.4,
+      "title": "Java Golang Developer",
+      "track": "sde",
+      "url": "https://www.ziprecruiter.com/c/Apex-Informatics/Job/Java-Golang-Developer/-in-Remote,US?jid=ff9377ff80ee0069"
     },
     "a449d4b8c9980e5d": {
       "company": "Neolytix",
@@ -791,14 +823,6 @@
       "title": "Software Engineer in Test",
       "track": "qa",
       "url": "https://in.linkedin.com/jobs/view/software-engineer-in-test-at-visilean-ltd-4495167580"
-    },
-    "b5bd22d866f94e02": {
-      "company": "Charles Schwab",
-      "first_seen": "2026-10-31",
-      "score": 40.4,
-      "title": "Charles Schwab Hiring Associate Java Developer in Hyderabad | Onsite",
-      "track": "sde",
-      "url": "https://softojobs.com/job/charles-schwab-hiring-associate-java-developer-in-hyderabad-onsite"
     },
     "b6f96d1546b0cde1": {
       "company": "Acquarius Capstorm Limited",
@@ -1122,12 +1146,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 16,
-      "date": "2026-09-30",
-      "new": 8
-    },
     {
       "api_requests": 6,
       "candidates_after_dedup": 1,
@@ -1660,6 +1678,12 @@
       "api_requests": 6,
       "candidates_after_dedup": 14,
       "date": "2026-12-30",
+      "new": 4
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 15,
+      "date": "2026-12-31",
       "new": 4
     }
   ]
