@@ -32,14 +32,6 @@
       "track": "sde",
       "url": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-ai-coding-project-remote-contract-at-alignerr-4507305272"
     },
-    "1054fd16f3b64dd2": {
-      "company": "Truelogic Software LLC",
-      "first_seen": "2026-11-01",
-      "score": 34.9,
-      "title": "Remote Senior Java Backend Engineer | AI-Driven Data Platform",
-      "track": "sde",
-      "url": "https://www.jobleads.com/us/job/remote-senior-java-backend-engineer-ai-driven-data-platform--united-states--e114fcac34e134d824b31b7a8914fde43"
-    },
     "11912246857a7e31": {
       "company": "Barclays",
       "first_seen": "2026-12-30",
@@ -272,14 +264,6 @@
       "track": "sde",
       "url": "https://www.freshersbridge.in/jobs/associate-software-engineer-python-oracle-sql-nielseniq"
     },
-    "4b78c2a8bc70a6d8": {
-      "company": "Marfeel",
-      "first_seen": "2026-11-01",
-      "score": 42.7,
-      "title": "Java Developer",
-      "track": "sde",
-      "url": "https://jobgether.com/offer/6ae2e88ad6c8b081a78f2412-java-developer"
-    },
     "4c89a8e44d86f131": {
       "company": "Syms Strategic Group, LLC",
       "first_seen": "2026-11-05",
@@ -368,14 +352,6 @@
       "track": "sde",
       "url": "https://in.linkedin.com/jobs/view/full-stack-software-developer-at-intelacia-4500119509"
     },
-    "5deefe4f0384d145": {
-      "company": "Writer Job USA",
-      "first_seen": "2026-11-01",
-      "score": 44.7,
-      "title": "SDET Automation Tester - Beginner Level Work From Home",
-      "track": "qa",
-      "url": "https://writerjobusa.wpcomstaging.com/sdet-automation-tester-beginner-level-work-from-home/"
-    },
     "5f95517999e5aab7": {
       "company": "Akamai Technologies",
       "first_seen": "2026-12-19",
@@ -399,14 +375,6 @@
       "title": "Junior QA Engineer: Automation Testing",
       "track": "qa",
       "url": "https://qajobsindia.com/job/junior-qa-engineer-automation-testing-job-in-hyderabad-telangana-0-2-years-dec-18/"
-    },
-    "662b0c7457a8e1d2": {
-      "company": "Calm.com",
-      "first_seen": "2026-11-01",
-      "score": 31.1,
-      "title": "Remote SDET: Quality Automation & CI/CD Leader",
-      "track": "qa",
-      "url": "https://www.jobleads.com/us/job/remote-sdet-quality-automation-ci-cd-leader--united-states--e6674f7f53b6ec72f5238c78e284d2dfa"
     },
     "686e7bea16d42e8c": {
       "company": "SynergisticIT",
@@ -439,22 +407,6 @@
       "title": "Remote-First Backend Engineer; Java Spring & AWS",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/remote-first-backend-engineer-java-spring-aws--united-states--e0081167761e51c55482a8984ee2a34be"
-    },
-    "6f4fc693cb389d1b": {
-      "company": "Navtech, Inc.",
-      "first_seen": "2026-11-01",
-      "score": 47.6,
-      "title": "Urgent Need : GO and Java Backend Developer : Cincinnati OH, - Remote : 6+ Months",
-      "track": "sde",
-      "url": "https://www.ziprecruiter.com/c/Navtech/Job/Urgent-Need-:-GO-and-Java-Backend-Developer-:-Cincinnati-OH,-Remote-:-6+-Months/-in-Remote,US?jid=18c4c822df1ccf7a"
-    },
-    "71d34bc24a448bad": {
-      "company": "Cognizant",
-      "first_seen": "2026-11-01",
-      "score": 77.4,
-      "title": "SDET / QA Automation Engineer - Playwright, Selenium, Java & Functional Testing",
-      "track": "qa",
-      "url": "https://www.adzuna.com/details/5945861430"
     },
     "724c0eef740b77b7": {
       "company": "BairesDev",
@@ -575,14 +527,6 @@
       "title": "Backend Engineer, AI Coding Task Design OpenTrain AI connects experienced professionals with paid, p",
       "track": "sde",
       "url": "https://www.jobleads.com/us/job/backend-engineer-ai-coding-task-design-opentrain-ai-connects-experienced-professionals-with-paid-p--united-states--e9b8b1eaf023a74f82feb7929d6bf5989"
-    },
-    "8708d2eaa28a8162": {
-      "company": "The Home Depot",
-      "first_seen": "2026-11-01",
-      "score": 27.4,
-      "title": "Remote Java Backend Engineer",
-      "track": "sde",
-      "url": "https://www.jobleads.com/us/job/remote-java-backend-engineer--georgia--eaa6781a82ba164ffc0bd1fce2363582f"
     },
     "8807019ee2eb16b2": {
       "company": "ZENNER India",
@@ -768,14 +712,6 @@
       "track": "qa",
       "url": "https://careers.neolytix.com/apply/cpTwcChJ77/Associate-Automation"
     },
-    "a7741397951099ed": {
-      "company": "Cognizant Technology Solutions Corporation",
-      "first_seen": "2026-11-01",
-      "score": 71.0,
-      "title": "Remote SDET Engineer: Playwright, Selenium & Java",
-      "track": "qa",
-      "url": "https://www.jobleads.com/us/job/remote-sdet-engineer-playwright-selenium-java--cheyenne--e828eaf55ea2ecea5efb65eee09221f6d"
-    },
     "a836c9d8400ccee9": {
       "company": "Archipelago Analytics Inc.",
       "first_seen": "2026-12-15",
@@ -871,6 +807,14 @@
       "title": "Entry Level Python Developer (Remote)",
       "track": "sde",
       "url": "https://talents.vaia.com/companies/synergisticit/indianapolis/entry-level-python-developer-remote-286119659/"
+    },
+    "bc7ef5661b50652e": {
+      "company": "Snapper IT",
+      "first_seen": "2027-01-01",
+      "score": 71.4,
+      "title": "Automation Testing Engineer, Fresher (Selenium, SQL)",
+      "track": "qa",
+      "url": "https://www.shine.com/jobs/automation-testing-engineer-fresher-selenium-sql/snapper-it/20577845"
     },
     "bf564a3cc56d6b96": {
       "company": "remote quest jobs",
@@ -992,14 +936,6 @@
       "track": "sde",
       "url": "https://in.linkedin.com/jobs/view/java-full-stack-trainer-at-stacknoble-4502139407"
     },
-    "db726753c4f0fd16": {
-      "company": "Polymarket",
-      "first_seen": "2026-11-01",
-      "score": 25.4,
-      "title": "Staff Backend Engineer \u2014 High-Scale Go Systems + Equity",
-      "track": "sde",
-      "url": "https://www.jobleads.com/us/job/staff-backend-engineer-high-scale-go-systems-equity--united-states--eecda52a9fbe42aa6943e3ae9960fbef3"
-    },
     "dbc12b7e99a9ffee": {
       "company": "remote quest jobs",
       "first_seen": "2026-11-17",
@@ -1088,14 +1024,6 @@
       "track": "qa",
       "url": "https://www.learn4good.com/jobs/online_remote/software_development/5602925536/e/"
     },
-    "f12b4845aea2370c": {
-      "company": "remote work",
-      "first_seen": "2026-11-01",
-      "score": 55.2,
-      "title": "Junior Golang Backend Engineer \u2013 Remote & Relocation Support",
-      "track": "sde",
-      "url": "https://www.jobleads.com/us/job/junior-golang-backend-engineer-remote-relocation-support--united-states--eb96db0d6e9a64795ac52b14b0650d32b"
-    },
     "f2ad12cc0ad3df6e": {
       "company": "Capgemini",
       "first_seen": "2026-12-06",
@@ -1146,12 +1074,6 @@
     }
   },
   "runs": [
-    {
-      "api_requests": 6,
-      "candidates_after_dedup": 1,
-      "date": "2026-10-01",
-      "new": 0
-    },
     {
       "api_requests": 5,
       "candidates_after_dedup": 1,
@@ -1685,6 +1607,12 @@
       "candidates_after_dedup": 15,
       "date": "2026-12-31",
       "new": 4
+    },
+    {
+      "api_requests": 6,
+      "candidates_after_dedup": 4,
+      "date": "2027-01-01",
+      "new": 1
     }
   ]
 }
